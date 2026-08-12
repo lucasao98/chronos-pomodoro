@@ -2,23 +2,20 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2.4rem;
-    flex-direction: column-reverse;
+    gap: 1.6rem;
     margin: 10rem 0;
-    padding-top: 3.2rem;
- }
+}
 
 .menuLink {
-    display: flex;
-    flex-direction: column;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.4rem;
-    font-size: 4.2rem;
-    font-weight: bold;
     text-decoration: none;
-    color: var(--primary);
+    background-color: var(--primary);
+    color: var(--text-over-primary);
     transition: all 0.1s ease-in-out;
+    padding: 1.2rem;
+    border-radius: 0.8rem;
 }
 
 .menuLink:hover {
@@ -26,6 +23,6 @@
 }
 
 .menuLink svg {
-    height: 6.4rem;
-    width: 6.4rem;
+    height: 2.4rem;
+    width: 2.4rem;
 }
